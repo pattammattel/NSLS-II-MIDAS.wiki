@@ -9,4 +9,5 @@ You have to build it from the source currently. In the future, a compiled versio
 
 ## Preview; MIDAS Main Window
 
-![alt text](https://github.com/pattammattel/NSLS-II-MIDAS/blob/main/Midas_view.JPG)
+
+![](https://github.com/pattammattel/NSLS-II-MIDAS/blob/main/Screenshots/Midas_Preview.JPG)
