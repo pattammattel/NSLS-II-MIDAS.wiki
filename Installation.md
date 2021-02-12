@@ -1,3 +1,6 @@
+You have to build it from the source currently. In the future, a compiled version will be available
+
+
 1. install python 3.7 (No tested for later versions yet). Make sure you check 'ADD TO PATH' during the installation.
 	If you already have this skip to the next step.
 2. download the MIDAS program to a folder 
