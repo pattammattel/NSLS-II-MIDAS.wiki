@@ -13,3 +13,9 @@
  
  
 To open the above data types use the file menu and select the file. Once loaded correctly you should see the image on the top panel and the spectrum on the bottom panel. In case of incorrect formatting or unsupported formats, the bottom left corner of the program shows the error. 
+
+### Create an image stack
+
+You can also create a 3D image stack from a selection of single tiff files. To do so choose "Open Multiple Files" options from the File menu.
+
+![File_Open](https://github.com/pattammattel/NSLS-II-MIDAS/blob/main/Screenshots/FileOpen.JPG)
