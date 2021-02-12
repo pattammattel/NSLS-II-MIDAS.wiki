@@ -2,7 +2,7 @@
 A software suite to load and analysis imaging and spectrosocpy data collected at NSLS-II, Brookhaven National Laboratory
 
 
-Installation
+## Installation
 
 1. install python 3.7 (No tested for later versions yet). Make sure you check 'ADD TO PATH' during the installation.
 	If you already have this skip to next step.
