@@ -1,1 +1,0 @@
-## Image and Spectrum Display Controls
