@@ -4,3 +4,10 @@ Welcome to the NSLS-II-MIDAS wiki!
 # MIDAS (Multimodal Image Data Analysis Software)
 
 A software suite to load and analyze X-ray image and spectroscopy data collected at the NSLS-II imaging and microscopy beamlines, Brookhaven National Laboratory.
+
+Language: Python (Version 3.7)
+OS Tested: Windows, Mac, & Linux 
+GUI Framework: PyQt5
+Installation: Build from source
+Supported Data Formats: h5 and tiff
+Author & Contact: Ajith Pattammattel, pattammattel@bnl.gov
