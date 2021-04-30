@@ -1,6 +1,6 @@
 You have to build it from the source currently. In the future, a compiled version will be available. 
 
-I highly recommend installing the package in a new python virtual environment. \href "https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/"
+I highly recommend installing the package in a new python virtual environment. Refer to: https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/
 
 
 1. install python 3.7 (No tested for later versions yet). Make sure you check 'ADD TO PATH' during the installation. If you already have this skip to the next step.
