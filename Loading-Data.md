@@ -26,6 +26,6 @@ Once loaded correctly you should see the image on the top panel and the spectrum
 ![Image Open](https://github.com/pattammattel/NSLS-II-MIDAS/blob/main/Screenshots/Midas_view.JPG)
 
 
-[Video Tutorial](https://youtu.be/gGEN52nWLqk)
+[Video Tutorial](https://www.youtube.com/watch?v=gGEN52nWLqk)
 
 
