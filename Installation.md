@@ -6,7 +6,7 @@ I highly recommend installing the package in a new python virtual environment. R
 2. download the MIDAS program to a folder 
 3. open a terminal program in the folder. (if not familiar check it here: https://www.groovypost.com/howto/open-command-window-terminal-window-specific-folder-windows-mac-linux/)
 4. Run `pip install -r requirements.txt` or `pip3 install -r requirements.txt`
-5. after all the downloads without errors, run `ipython main.py`. The program should appear now.
+5. after all the downloads without errors, run `python main.py`. The program should appear now.
 
 ## Preview; MIDAS Main Window
 
