@@ -13,3 +13,8 @@ I highly recommend installing the package in a new python virtual environment. R
 
 
 ![](https://github.com/pattammattel/NSLS-II-MIDAS/blob/main/Screenshots/Midas_Preview.JPG)
+
+
+## Create a Desktop Shortcut (update on July 2021)
+
+Once you have the files and packages installed, a desktop shortcut can be created. To do so run; `python midas_shortcut.py`
