@@ -16,4 +16,8 @@ Installation: Build from source
 
 Supported Data Formats: h5 and tiff
 
+## Structure
+
+![](https://github.com/pattammattel/NSLS-II-MIDAS/blob/main/Screenshots/midas_structure.jpg)
+
 Author & Contact: Ajith Pattammattel, pattammattel@bnl.gov
