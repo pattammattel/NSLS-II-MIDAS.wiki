@@ -5,7 +5,7 @@
 3. ### Easy Install for Windows Users Only 
    1. double click on the `conda_install.bat` file
    2. go get a coffee or snack. Installation takes a while :)
-   3. once you see the terminal inactive, double click on `MIDAS Application.bat` file. The application should appear now.
+   3. once you see the terminal inactive or closed, double click on `MIDAS Application.bat` file. The application should appear now.
    4. (Optional) Right-click on the  `MIDAS Application.bat` file and create a shortcut to the desktop or another desired location
 
 4. ### macOS Users (shortcut coming soon)
