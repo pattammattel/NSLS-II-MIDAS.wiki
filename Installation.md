@@ -16,4 +16,4 @@ I highly recommend installing the package in a new python virtual environment. R
 
 ## Create a Desktop Shortcut (update on July 2021)
 
-Once you have the files and packages installed, a desktop shortcut can be created. To do so run; `python midas_shortcut.py` at the same terminal. 
+Once you have the files and packages installed, a desktop shortcut can be created. To do so run; `python setup.py` at the same terminal. 
