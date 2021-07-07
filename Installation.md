@@ -8,15 +8,15 @@
    3. once you see the terminal inactive, double click on `MIDAS Application.bat` file. The application should appear now.
    4. (Optional) Right-click on the  `MIDAS Application.bat` file and create a shortcut to the desktop or another desired location
 
+4. ### macOS Users (shortcut coming soon)
+   1. open a terminal (bash) in the midas installed folder and type `conda env create --file environment.yml` and wait for downloads
+   2. type `conda activate `NSLS-II-MIDAS`
+   3. `ipython main.py` should open the program
 
 
+***
 
-
-
-
-
-
-You have to build it from the source currently. In the future, a compiled version will be available. 
+## build it from the source 
 
 1. install python 3.7 (No tested for later versions yet). Make sure you check 'ADD TO PATH' during the installation. If you already have this skip to the next step.
 2. download or clone the MIDAS program files to a folder 
@@ -30,8 +30,3 @@ Note: I highly recommend installing the package in a new python virtual environm
 
 
 ![](https://github.com/pattammattel/NSLS-II-MIDAS/blob/main/Screenshots/Midas_Preview.JPG)
-
-
-## Create a Desktop Shortcut (update on July 2021)
-
-Once you have the files and packages installed, a desktop shortcut can be created. To do so run; `python setup.py` at the same terminal. 
