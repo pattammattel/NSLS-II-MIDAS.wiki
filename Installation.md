@@ -1,3 +1,21 @@
+## Using Conda
+
+1. Download the latest Anaconda (https://www.anaconda.com/products/individual)
+2. download or clone the MIDAS program files to a folder 
+3. ### Easy Install for Windows Users Only 
+   1. double click on the `conda_install.bat` file
+   2. get a coffee or snack. Installation takes a while :)
+   3. once you see the terminal inactive, double click on `MIDAS Application.bat` file. The application should appear now.
+   4. (Optional) Right-click on the  `MIDAS Application.bat` file and create a shortcut to the desktop or another desired location
+
+
+
+
+
+
+
+
+
 You have to build it from the source currently. In the future, a compiled version will be available. 
 
 1. install python 3.7 (No tested for later versions yet). Make sure you check 'ADD TO PATH' during the installation. If you already have this skip to the next step.
