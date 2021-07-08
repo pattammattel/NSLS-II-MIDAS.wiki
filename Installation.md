@@ -1,4 +1,4 @@
-## Using Conda
+# Using Conda
 
 1. Download the latest Anaconda (https://www.anaconda.com/products/individual)
 2. download or clone the MIDAS program files to a folder 
