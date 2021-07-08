@@ -23,6 +23,7 @@
 3. open a terminal program in the folder. (if not familiar check it here: https://www.groovypost.com/howto/open-command-window-terminal-window-specific-folder-windows-mac-linux/)
 4. Run `pip install -r requirements.txt` or `pip3 install -r requirements.txt`
 5. after all the downloads without errors, run `python main.py`. The program should appear now.
+6. (OPTIONAL) You can create a desktop shortcut by running `python setup.py`.
 
 Note: I highly recommend installing the package in a new python virtual environment. Refer to: https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/
 
