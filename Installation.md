@@ -12,6 +12,7 @@
    1. open a terminal (bash) in the midas installed folder and type `conda env create --file environment.yml` and wait for downloads
    2. type `conda activate `NSLS-II-MIDAS`
    3. `ipython main.py` should open the program
+   4. (OPTIONAL) You can create a desktop shortcut by running `python setup.py`.
 
 
 ***
