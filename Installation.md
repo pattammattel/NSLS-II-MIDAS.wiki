@@ -1,4 +1,4 @@
-# Using Conda
+# Using Conda Environment
 
 1. Download the latest Anaconda (https://www.anaconda.com/products/individual)
 2. download or clone the MIDAS program files to a folder 
@@ -10,7 +10,7 @@
 
 4. ### macOS Users (shortcut coming soon)
    1. open a terminal (bash) in the midas installed folder and type `conda env create --file environment.yml` and wait for downloads
-   2. type `conda activate `NSLS-II-MIDAS`
+   2. type `conda activate NSLS-II-MIDAS`
    3. `ipython main.py` should open the program
    
 
